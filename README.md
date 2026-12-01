@@ -182,6 +182,38 @@ The system architecture shows how the React frontend communicates with the ASP.N
 This made it easier to quickly understand what each API does while testing.
 
 ---
+## AWS Cloud Migration – December 2026
+
+Migrated an existing ASP.NET Core Web API and PostgreSQL database from a local development environment to AWS.
+
+### Cloud Architecture
+
+- **Amazon EC2:** Ubuntu 24.04 LTS, t3.small
+- **Amazon EBS:** 20 GiB gp3 SSD
+- **Amazon RDS:** PostgreSQL, db.t4g.micro
+- **AWS Region:** Asia Pacific (Melbourne)
+
+### Implementation
+
+- Provisioned and configured an EC2 Linux instance.
+- Configured VPC security groups for EC2 and RDS connectivity.
+- Established secure remote access using SSH.
+- Installed .NET 8 and deployed the backend application from GitHub.
+- Migrated PostgreSQL data using pg_dump, SCP and psql.
+- Configured database credentials using environment variables.
+- Established encrypted database communication using TLS.
+- Validated API functionality using curl and successfully retrieved migrated data.
+
+### Result
+
+Successfully migrated the backend application and database to AWS and verified API functionality.
+
+### Future Improvements
+
+- React frontend deployment
+- HTTPS configuration
+- CI/CD automation
+- CloudWatch monitoring
 
 ## Author
 
